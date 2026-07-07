@@ -1,0 +1,23 @@
+{
+  "name": "trello-mcp-server",
+  "version": "1.0.0",
+  "description": "Trello REST API를 감싸는 MCP(Model Context Protocol) 서버 - Claude Desktop/Code에서 Trello 보드/카드를 조회하고 조작할 수 있게 해줍니다.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "trello-mcp-server": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["mcp", "trello", "claude", "model-context-protocol"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.24.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
